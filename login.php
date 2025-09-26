@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     if ($user['role_id'] == 1) {
         header("Location: dashboard_admin.php");
     } elseif ($user['role_id'] == 2) {
-        header("Location: home.php");
+        header("Location: index.php");
     } else {
         echo "<script>alert('Gagal Login'); window.location.href='login.php';</script>";
     }
@@ -62,7 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         .login-box h2 {
             text-align: center;
             margin-bottom: 25px;
-            color: #00796b;
+            color: #2e3131ff;
         }
 
         .form-group {
@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         button {
             width: 100%;
             padding: 10px;
-            background-color: #00796b;
+            background-color: #171818ff;
             color: white;
             border: none;
             border-radius: 4px;
@@ -96,7 +96,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
 
         button:hover {
-            background-color: #00695c;
+            background-color: #343b3bff;
         }
 
         .register-link {
@@ -131,6 +131,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             </div>
 
             <button type="submit">Masuk</button>
+            <a href="daftar.php" style="color:black;">Belum punya akun?Daftar sekarang</a>
 
              
             </div>

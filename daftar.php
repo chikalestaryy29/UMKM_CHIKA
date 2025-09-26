@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #e3f2fd;
+            background-color: #e3fdfbff;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -51,14 +51,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             background-color: white;
             padding: 25px;
             border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
             width: 300px;
         }
 
         .login-container h2 {
             text-align: center;
             margin-bottom: 20px;
-            color: #1976d2;
+            color: #1d2c26dc;
         }
 
         .form-group {
@@ -81,7 +81,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         button {
             width: 100%;
             padding: 10px;
-            background-color: #1976d2;
+            background-color: #1e1f20ff;
             color: white;
             border: none;
             border-radius: 4px;
